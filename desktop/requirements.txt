@@ -1,0 +1,5 @@
+# Optional for native Edge WebView2 window (falls back to Edge/Chrome --app mode automatically if omitted)
+pywebview>=5.0
+
+# Only needed if compiling a standalone Windows .exe:
+# pyinstaller>=6.0

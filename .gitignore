@@ -1,0 +1,23 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+build/
+.cloudflare/
+desktop/__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local User Save Data & Generated Duplicate Compendium
+data/
+src/data/compendium.json
+
+# Binaries & Local Character Exports / Source PDFs
+*.pdf
+*.exe
+Estarian_Character_Sheet.html
+
+# OS / Editor Junk
+.DS_Store
+Thumbs.db
+*.log
