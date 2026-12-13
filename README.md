@@ -46,7 +46,7 @@ npm install
 npm run dev
 ```
 
-Or build the Cloudflare-ready installable PWA with:
+Or build a standard production web bundle with:
 
 ```bash
 npm run build
